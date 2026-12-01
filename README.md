@@ -42,4 +42,4 @@ The program takes only CSV files and expects column headers named excactly `time
 
 ## Troubleshooting
 
-If there's any issues please first consult the installation guide first which can be located here: [Installation guide](docs/INSTALL.md). This program does **not** diagnose system failures, repair/modify the input CSV, or does anything outside of the user's computer. If there's still issues you can open a issue in this repository describing the issue and how it occurs.
+If there's any issues please first consult the installation guide first which can be located here: [Installation guide](docs/INSTALL.md). This program does **not** diagnose system failures, repair/modify the input CSV, or do anything outside of the user's computer. If there's still issues you can open a issue in this repository describing the issue and how it occurs.
