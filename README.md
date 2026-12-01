@@ -7,7 +7,7 @@ LogLens is a local, command-line Python script which counts records in a CSV log
 3 things are required to run LogLens:
 1. a terminal that you can run commands
 2. A CSV log file to analyze. An example file can be found here [Example log file](data/sample_logs.csv)
-3. Python 3.10 or newer is needed and only uses its standard library. You can check by running the command below in your terminal
+3. Python **3.10** or newer is needed and only uses its standard library. You can check by running the command below in your terminal
 ```bash
 python --version
 ```
@@ -42,4 +42,4 @@ The program takes only CSV files and expects column headers named excactly `time
 
 ## Troubleshooting
 
-If there's any issues please first consult the installation guide first which can be located here: [Installation guide](docs/INSTALL.md). If there's still issues you can open a issue in this repository describing the issue and how it occurs.
+If there's any issues please first consult the installation guide first which can be located here: [Installation guide](docs/INSTALL.md). This program does **not** diagnose system failures, repair/modify the input CSV, or does anything outside of the user's computer. If there's still issues you can open a issue in this repository describing the issue and how it occurs.
