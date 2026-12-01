@@ -1,10 +1,13 @@
 # How to install LogLens and use it
 
-This is the guide on how to install and get LogLens up and running.
+This is the guide on how to install and get LogLens up and running. Please note that the example commands use `python` however some computers the Python launcher may be `python3` or `py` isntead.
 
 ## Things you need
 
-* Python 3.10 or newer.
+* Python 3.10 or newer. Check your version by running:
+```bash
+python --version
+```
 * A terminal to run commands
 * A CSV file containing data logs with column headers of `timestamp`, `level`, and `message`. See here for an example: [Example log file](data/sample_logs.csv)
 
