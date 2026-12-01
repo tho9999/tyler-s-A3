@@ -42,7 +42,7 @@ Records matching ERROR: 2
 
 Now move on to Using your own file section.
 
-## Using your own file
+## Using your own file and usage
 
 Take a look at the sample file for reference which can be found here: [Example log file](data/sample_logs.csv).
 
@@ -51,6 +51,10 @@ First, take a CSV file from your logging system and put it in the project direct
 python loglens.py --file <pathtoyourlog.csv>
 ```
 
+To see valid command line options:
+```bash
+python loglens.py --help
+```
 
 ## Problems and fixes
 
