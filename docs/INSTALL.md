@@ -1,12 +1,12 @@
 # How to install LogLens and use it
 
-These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
+This is the guide on how to install and get LogLens up and running.
 
 ## Things you need
 
-* Python 3.8 or newer, plus pip.
-* A network connection so LogLens can upload your files for checking.
-* A file containing logs from your computer or a work system.
+* Python 3.10 or newer.
+* A terminal to run commands
+* A CSV file containing data logs with column headers of `timestamp`, `level`, and `message`. See here for an example: [Example log file](data/sample_logs.csv)
 
 ## Getting the program
 
