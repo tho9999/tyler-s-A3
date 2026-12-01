@@ -51,7 +51,7 @@ First, take a CSV file from your logging system and put it in the project direct
 python loglens.py --file <pathtoyourlog.csv>
 ```
 
-To see valid command line options:
+To see extra valid command line options:
 ```bash
 python loglens.py --help
 ```
