@@ -2,7 +2,7 @@
 
 This is the guide on how to install and get LogLens up and running. Please note that the example commands use `python` however some computers the Python launcher may be `python3` or `py` isntead.
 
-## Things you need
+## Requirements for Loglens
 
 * Python 3.10 or newer. Check your version by running:
 ```bash
