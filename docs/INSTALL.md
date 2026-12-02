@@ -1,6 +1,6 @@
 # How to install LogLens and use it
 
-This is the guide on how to install and get LogLens up and running. Please note that the example commands use `python` however some computers the Python launcher may be `python3` or `py` isntead.
+This is the guide on how to install and get LogLens up and running. Please note that the example commands use `python` however some computers the Python launcher may be `python3` or `py` instead.
 
 ## Requirements for Loglens
 
