@@ -12,6 +12,10 @@ LogLens is a local, command-line Python script which counts records in a CSV log
 python --version
 ```
 
+## Input format
+
+The program takes only CSV files and expects column headers named excactly `timestamp`, `level`, and `message`. Each row's level should be `INFO`, `WARN`, and `ERROR` (uppercase). An example file on how the csv should look can be found here [Example log file](data/sample_logs.csv).
+
 ## Quick start
 
 1. Get the required files. In the repository's GitHub page click the button that says Code, then click download zip and extract the file.
@@ -35,10 +39,6 @@ To see valid command line options run:
 ```bash
 python loglens.py --help
 ```
-
-## Input format
-
-The program takes only CSV files and expects column headers named excactly `timestamp`, `level`, and `message`. Each row's level should be `INFO`, `WARN`, and `ERROR` (uppercase). An example file on how the csv should look can be found here [Example log file](data/sample_logs.csv).
 
 ## Troubleshooting
 
