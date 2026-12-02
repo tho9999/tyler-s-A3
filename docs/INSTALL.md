@@ -65,4 +65,4 @@ python loglens.py --help
 ```bash
 python --version
 ```
-If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. If possible please describe step by step how you got to the error.
+If none of this works, open a public GitHub issue and provide a description of the problem along with a minimal example.
