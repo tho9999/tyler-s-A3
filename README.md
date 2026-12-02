@@ -31,7 +31,7 @@ Records matching ERROR: 2
 
 ## Using the program
 
-The --file along with the path to file is required. The --level is not required and will count only the given level of what you input of either `INFO`, `WARN`, and `ERROR`. If the --level flag is left out the program will count all records. Run the following command once your in the root:
+The --file along with the path to file is required. The --level is not required and will count only the given level of what you input of either `INFO`, `WARN`, and `ERROR`. If the --level flag is left out the program will count all records. Run the following command once you're in the root:
 ```bash
 python loglens.py --file <path to csv> [--level <LEVEL>]
 ```
